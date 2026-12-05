@@ -53,7 +53,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   ];
 
   return (
-    <header className="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800">
+    <header className="sticky top-0 z-50 bg-slate-900/95 backdrop-blur-md border-b border-slate-800 pt-[env(safe-area-inset-top)]">
       {/* 最上部：2大メソッド切替タブ（Beat Master ⇄ Chunk Master） */}
       <div className="bg-slate-950/90 border-b border-slate-800/80 px-4 py-1.5">
         <div className="max-w-6xl mx-auto flex items-center justify-between">

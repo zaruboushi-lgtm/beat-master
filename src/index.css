@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-slate-100 min-h-screen font-sans antialiased selection:bg-indigo-500 selection:text-white;
+  }
+}
+
+@keyframes pulse-subtle {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.05); opacity: 0.9; }
+}
+
+@keyframes beat-hit {
+  0% { transform: scale(0.95); }
+  50% { transform: scale(1.15); filter: drop-shadow(0 0 12px rgba(244, 63, 94, 0.7)); }
+  100% { transform: scale(1); }
+}
+
+.animate-beat-hit {
+  animation: beat-hit 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.animate-pulse-subtle {
+  animation: pulse-subtle 2s infinite ease-in-out;
+}
